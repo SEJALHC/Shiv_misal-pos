@@ -1,0 +1,15 @@
+{
+  "name": "Shiv Misal Snacks Center POS",
+  "short_name": "Shiv POS",
+  "start_url": "./shiv-misal-pos.html",
+  "display": "standalone",
+  "background_color": "#1A0A00",
+  "theme_color": "#E8521A",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/512/curry.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
